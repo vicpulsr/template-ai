@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Projeto Next.js com Tailwind CSS, shadcn/ui e ECharts
 
-## Getting Started
+Um template completo de Next.js pronto para desenvolvimento, incluindo todos os componentes do shadcn/ui.
 
-First, run the development server:
+## 📦 O que foi instalado
 
+### Core
+- **Next.js 16+** - Framework React com App Router
+- **TypeScript** - Tipagem estática
+- **React 19** - Biblioteca de UI
+
+### Estilização
+- **Tailwind CSS v4** - Utilitários CSS
+- **PostCSS** - Processamento de CSS
+
+### Componentes UI
+- **shadcn/ui** - 46+ componentes prontos
+
+### Gráficos
+- **ECharts** - Biblioteca de visualização de dados
+- **echarts-for-react** - Wrapper React para ECharts
+
+### Developer Tools
+- **ESLint** - Linter de código
+
+## 🚀 Como começar
+
+### Desenvolvimento
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra http://localhost:3000 no seu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build para produção
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 💡 Como usar os componentes
 
-## Learn More
+### Button
+```tsx
+import { Button } from "@/components/t default function App() {
+  return <Button>Clique em mim</Button>
+}
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Card
+```tsx
+impo
+Um template completo de Next.jcription, CardHeader, CardTitle } from "@/components/ui/card"
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+export default function App() {
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Título</CardTitle>
+        <CardDescription>Descrição</CardDescr- **React 19/CardHeader>
+      <CardContent>Conteúdo</CardContent>
+    - **Tailwind CSS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### ECharts
+```tsx
+"use client"
 
-## Deploy on Vercel
+import ReactECharts from "echarts-for-react"
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+export default function Chart() {
+  const option = {
+    title: { text: "Meu- ráfico" },
+    tooltip: { trigger: "axis" },
+    xA
+### Developer tegory", data: ["Jan", "Feb", "Mar"] },
+    yAxis: { type: 
+## 🚀 Como começar
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Des [120, 200, 150], type: "line" }]
+  }
+
+  return <React`Charts option={option} style={{ height: "400px" }} />
+}
+```
+
+## 📚 Recursos úteis
+
+- npm rtação Next.js](https://nextjs.org/cs)
+- [Documentação Tailwind CSS](https://timpndcs  return <Button>Clique em mim</Button>
+}
+```
+
+###hadcn.com)
+- [}
+```
+
+### Card
+```tsx
+impo
+Um templs.apache.org/en/option.html)
+
+##
+export default function App() {
+  return  Inicia servidor de desenvolvimento
+- `npm run buil  return (
+    <Caa produção
+- `npm run start` - Ini     vidor de produção
+- `npm run lint` - Executa ESLint      <CardContent>Conteúdo</CardCshadcn/ui
+
+```bash
+npx shadcn@latest     - ome-do-componente]
+```
+
+---
+
+**Pronto
+### ECharts
+``` 🎉
